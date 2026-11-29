@@ -52,8 +52,8 @@ POST = {
   ("h2", "coste", "Qué cuesta cada uno"),
   ("p", "Como referencia para la provincia, lo que se mueve el mercado en 2026 (orientativo, cada caso es distinto):"),
   ("table", ["Tipo de SEO", "Para quién", "Inversión mensual típica", "Primeros resultados", "Plazo realista"], [
-    ["Local (ficha + web local)", "Negocios con local o a domicilio en Cádiz", "250-500 €/mes", "4-8 semanas", "3-6 meses"],
-    ["Local + diseño web nuevo", "Negocios sin web o con web vieja", "300-600 € setup + 250 €/mes", "6-10 semanas", "4-8 meses"],
+    ["Local (ficha + web local)", "Negocios con local o a domicilio en Cádiz", "150-400 €/mes", "4-8 semanas", "3-6 meses"],
+    ["Local + diseño web nuevo", "Negocios sin web o con web vieja", "desde 300 € setup + 150-400 €/mes", "6-10 semanas", "4-8 meses"],
     ["Nacional (contenido + enlaces)", "Tiendas online, SaaS, formación online", "800-2.500 €/mes", "3-6 meses", "12-24 meses"],
     ["Mixto (local primero, luego nacional)", "Bodegas, floristerías con envío, estudios", "Fase 1 local, luego según alcance", "4-8 semanas (local)", "6-18 meses"],
   ]),
@@ -67,6 +67,6 @@ POST = {
   ("¿El SEO local incluye el Google Business Profile?",
    "Siempre. La ficha de Google es la base del SEO local: es lo que te pone en el mapa y en el Local Pack. Sin ficha verificada y activa, el resto del trabajo rinde mucho menos. Por eso siempre empiezo por ahí con los clientes de la provincia."),
   ("¿Cuánto cuesta el SEO local en Cádiz?",
-   "En Casas Digital el SEO mensual arranca desde 250 €/mes sin permanencia, y la auditoría inicial es gratuita. El diseño web en Cádiz empieza en 300 € para una landing y 600 € para una web de varias páginas. La inversión exacta depende del sector, la competencia y el punto de partida."),
+   "En Casas Digital el SEO mensual para un negocio local se mueve entre 150 y 400 € al mes, sin permanencia, y la auditoría inicial es gratuita. El diseño web en Cádiz empieza en 300 €. La inversión exacta depende del sector, la competencia y el punto de partida."),
  ],
 }
