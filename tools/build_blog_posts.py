@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from tools.blog_post_render import write_post
 import html as H
 
-MODULES = ["post_gbp_errores", "post_seo_jerez", "post_local_vs_nacional", "post_auditoria", "post_cuanto_tarda"]
+MODULES = ["post_gbp_errores", "post_seo_jerez", "post_local_vs_nacional", "post_auditoria", "post_cuanto_tarda", "post_seo_chiclana"]
 BLOG = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "blog")
 
 
