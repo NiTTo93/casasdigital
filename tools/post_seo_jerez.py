@@ -74,7 +74,7 @@ POST = {
  ],
  "faqs": [
   ("¿Cuánto cuesta el SEO en Jerez de la Frontera?",
-   "Depende del punto de partida y del sector. En Casas Digital la auditoría inicial es gratis y el SEO mensual arranca desde 250 €/mes sin permanencia. Para una web nueva, el diseño web en Jerez empieza en 300 € para una landing y 600 € para una web de varias páginas. Lo importante no es el precio sino que cada euro se vea en resultados medibles."),
+   "Depende del punto de partida y del sector. En Casas Digital la auditoría inicial es gratis y el SEO mensual para un negocio local se mueve entre 150 y 400 € al mes, sin permanencia. Para una web nueva, el diseño web en Jerez empieza en 300 €. Lo importante no es el precio sino que cada euro se vea en resultados medibles."),
   ("¿Puedo posicionar mi negocio en Jerez sin web, solo con la ficha de Google?",
    "Parcialmente. La ficha te pone en el mapa y en las búsquedas \"cerca de mí\", que es mucho. Pero para las búsquedas orgánicas tipo <em>dentista Jerez</em>, Google muestra webs. Sin web, pierdes la mitad del tráfico posible. Lo ideal es ficha + web, cada una cubriendo su parte."),
   ("¿Es lo mismo hacer SEO en Jerez que en Cádiz capital?",

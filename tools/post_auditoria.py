@@ -65,7 +65,7 @@ POST = {
  ],
  "faqs": [
   ("¿Cuánto cuesta una auditoría SEO en Cádiz?",
-   "En Casas Digital hay dos opciones: la auditoría exprés es <strong>gratuita</strong> y en 48 horas te digo los 5 puntos más importantes que le pasan a tu web. La auditoría completa es de 150 € (pago único) e incluye videollamada para repasarla juntos. Ninguna de las dos obliga a contratar nada después."),
+   "En Casas Digital la auditoría inicial es <strong>gratuita</strong>: en 48 horas te digo los puntos más importantes que le pasan a tu web y los repasamos juntos, sin que ello obligue a contratar nada después."),
   ("¿Cuánto tarda una auditoría SEO?",
    "La exprés, 48 horas. La completa, entre 5 y 7 días laborables desde que me pasas acceso a Search Console y Analytics (si los tienes; si no, te ayudo a ponerlos, es gratis)."),
   ("¿Necesito tener Search Console para que me hagan una auditoría?",
