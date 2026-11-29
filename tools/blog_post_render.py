@@ -92,7 +92,7 @@ def render_post(post):
     start = s.index('<div class="article-body">')
     end_marker = '\n<section class="section" style="padding-top:0">'
     end = s.index(end_marker, start)
-    new_body = f'<div class="article-body">\n{_body(post)}\n{_faqs(post)}\n</div>\n'
+    new_body = f'<div class="article-body">\n{_body(post)}\n{_faqs(post)}\n</div>\n</div>\n</section>\n'
     s = s[:start] + new_body + s[end:]
     # breadcrumb schema (apuntaba al post plantilla)
     s = re.sub(r'"@type": "ListItem",\s*"position": 3,\s*"name": "[^"]*",\s*"item": "[^"]*"',
@@ -116,6 +116,19 @@ def write_post(post, out_dir):
     assert "como-aparecer" not in h, "quedan restos del template (slug)"
     assert "aparecer en Google Maps?" not in h and "Solicitar consulta gratuita" not in h, "quedan restos del CTA plantilla"
     assert h.count("<h1") == 1
+    # balance de etiquetas: debe quedar igual que el template (stack vacío)
+    from html.parser import HTMLParser
+    class _P(HTMLParser):
+        VOID = {"meta", "link", "br", "img", "hr", "input", "source", "path"}
+        def __init__(s): super().__init__(); s.stack = []
+        def handle_starttag(s, tag, attrs):
+            if tag not in s.VOID: s.stack.append(tag)
+        def handle_endtag(s, tag):
+            if tag in s.VOID: return
+            if s.stack and s.stack[-1] == tag: s.stack.pop()
+            else: s.stack.append("ERR:" + tag)
+    pp = _P(); pp.feed(h)
+    assert not pp.stack, f"HTML desbalanceado en {post['slug']}: {pp.stack}"
     p = os.path.join(out_dir, post["slug"] + ".html")
     open(p, "w", encoding="utf-8").write(h)
     return p
