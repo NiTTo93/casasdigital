@@ -13,11 +13,28 @@ def _load_template():
     return s
 
 
+AUTHOR_URL = "https://casasdigital.es/sobre-mi.html"
+AUTHOR_LINKEDIN = "https://www.linkedin.com/in/juanjesuscasas/"
+AUTHOR_IMG = "https://casasdigital.es/img/juan1.jpg"
+
+BYLINE = (
+    '<div class="article-byline" itemscope itemtype="https://schema.org/Person">'
+    f'<a href="../sobre-mi.html" class="article-byline__avatar" rel="author" itemprop="url">'
+    f'<img src="../img/juan-casas-160.jpg" alt="Juan Casas" width="44" height="44" loading="lazy" itemprop="image"></a>'
+    '<div class="article-byline__text">'
+    f'<a href="../sobre-mi.html" class="article-byline__name" rel="author" itemprop="name">Juan Casas</a>'
+    '<span class="article-byline__meta">Consultor SEO en Cádiz · <time datetime="{date}">{date_label}</time></span>'
+    '</div></div>'
+)
+
+
 def _schema_article(post):
     return json.dumps({
         "@context": "https://schema.org", "@type": "Article",
         "headline": post["h1"], "description": post["desc"],
-        "author": {"@type": "Person", "name": "Juan Casas", "url": "https://casasdigital.es"},
+        "author": {"@type": "Person", "@id": "https://casasdigital.es/#juan-casas", "name": "Juan Casas",
+                   "url": AUTHOR_URL, "image": AUTHOR_IMG, "sameAs": [AUTHOR_LINKEDIN],
+                   "jobTitle": "Consultor SEO"},
         "publisher": {"@type": "Organization", "name": "Casas Digital", "url": "https://casasdigital.es"},
         "datePublished": post["date"], "dateModified": post["date"],
         "mainEntityOfPage": f"https://casasdigital.es/blog/{post['slug']}.html",
@@ -65,7 +82,6 @@ def _faqs(post):
 
 def render_post(post):
     s = _load_template()
-    s = s.replace('href="../css/style.css?v=20261127e"', 'href="../css/style.css?v=20261129"', 1)
     s = re.sub(r"<title>.*?</title>", lambda m: f"<title>{H.escape(post['title'])}</title>", s, count=1, flags=re.S)
     s = re.sub(r'<meta name="description" content=".*?">', lambda m: f'<meta name="description" content="{H.escape(post["desc"], quote=True)}">', s, count=1, flags=re.S)
     s = re.sub(r'<meta property="article:modified_time" content="[^"]*">', f'<meta property="article:modified_time" content="{post["date"]}">', s, count=1)
@@ -85,6 +101,12 @@ def render_post(post):
     s = re.sub(r'<span class="article-hero__read">[^<]*</span>', f'<span class="article-hero__read">{post["read"]}</span>', s, count=1)
     s = re.sub(r'<h1>.*?</h1>', lambda m: f"<h1>{H.escape(post['h1'])}</h1>", s, count=1, flags=re.S)
     s = re.sub(r'<p class="article-hero__intro">.*?</p>', lambda m: f'<p class="article-hero__intro">{H.escape(post["intro"])}</p>', s, count=1, flags=re.S)
+    # byline de autor: foto + nombre + fecha, enlazado a la página de autor
+    byline = (BYLINE.replace("{date}", post["date"]).replace("{date_label}", H.escape(post["date_label"])))
+    if 'class="article-byline"' in s:
+        s = re.sub(r'<div class="article-byline".*?</div></div>', lambda m: byline, s, count=1, flags=re.S)
+    else:
+        s = s.replace('<p class="article-hero__intro">', byline + '\n  <p class="article-hero__intro">', 1)
     # TOC
     toc = "\n".join(f'      <li><a href="#{i}">{l}</a></li>' for i, l in post["toc"])
     s = re.sub(r'<div class="article-toc__title">Contenido</div>\s*<ol>.*?</ol>', lambda m: f'<div class="article-toc__title">Contenido</div>\n    <ol>\n{toc}\n    </ol>', s, count=1, flags=re.S)

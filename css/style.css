@@ -146,6 +146,14 @@ a:hover{color:var(--accent-2)}
 .footer__social{display:flex;justify-content:center;gap:16px;margin-top:4px}
 .footer__social a{color:var(--gray);font-size:.85rem;display:inline-flex;align-items:center;gap:6px}
 .footer__social a:hover{color:var(--accent)}
+/* Byline de autor en posts */
+.article-byline{display:flex;align-items:center;gap:14px;margin:28px 0 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.08)}
+.article-byline__avatar{display:block;flex:0 0 44px;border-radius:50%;overflow:hidden;border:2px solid rgba(79,125,249,.35)}
+.article-byline__avatar img{display:block;width:44px;height:44px;object-fit:cover}
+.article-byline__text{display:flex;flex-direction:column;gap:2px}
+.article-byline__name{color:var(--white);font-weight:600;font-size:.95rem;text-decoration:none}
+.article-byline__name:hover{color:var(--accent)}
+.article-byline__meta{color:var(--gray);font-size:.8rem}
 @media(max-width:768px){.brands__grid{grid-template-columns:1fr 1fr}}
 
 
