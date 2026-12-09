@@ -1,0 +1,6 @@
+# El repo es PUBLICO y Hostinger despliega todo lo versionado.
+# Nada de documentos internos en la raiz: van en /root/casasdigital-privado/
+/*.pdf
+/*.md
+!/README.md
+.DS_Store
