@@ -5,3 +5,9 @@ RewriteRule ^(.*)index\.html$ /$1 [R=301,L]
 
 # llms.txt como markdown
 AddType text/markdown .md .txt
+
+# Documentos internos retirados del repo (Hostinger deja en el servidor lo que ya no esta en el repo): nunca accesibles
+RewriteRule ^(PROSPECCION-BAHIA-LEADS\.(pdf|md)|AVISO-ACPUERTO\.pdf|CAZA-FALLOS-BAHIA\.md|PLAN-BAHIA-SEO\.md|POST-LINKEDIN-BAHIA\.md|PITCH-PRENSA-BAHIA\.md|SPEECH-[A-Z0-9-]+\.md|\.DS_Store|\.gitignore)$ - [R=404,L]
+
+# Scripts internos (tools/): no son contenido de la web
+RewriteRule ^tools/ - [R=404,L]
