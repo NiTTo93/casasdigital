@@ -21,7 +21,7 @@ POST = {
   ("coste", "Qué cuesta cada uno"),
   ("faq", "Preguntas frecuentes"),
  ],
- "cta_p": 'Analizo tu negocio, te digo qué tipo de SEO necesitas de verdad y por qué. Sin permanencia y con datos a la vista.',
+ "cta_p": 'Analizo tu negocio, te digo qué tipo de SEO necesitas de verdad y por qué. Contrato mínimo de 3 meses y datos a la vista.',
  "cta_h2": "¿No sabes qué tipo de SEO necesita tu negocio?",
  "cta_btn": "Ver SEO local →",
  "body": [
@@ -67,6 +67,6 @@ POST = {
   ("¿El SEO local incluye el Google Business Profile?",
    "Siempre. La ficha de Google es la base del SEO local: es lo que te pone en el mapa y en el Local Pack. Sin ficha verificada y activa, el resto del trabajo rinde mucho menos. Por eso siempre empiezo por ahí con los clientes de la provincia."),
   ("¿Cuánto cuesta el SEO local en Cádiz?",
-   "En Casas Digital el SEO mensual para un negocio local se mueve entre 150 y 400 € al mes, sin permanencia, y la auditoría inicial es gratuita. El diseño web en Cádiz empieza en 300 €. La inversión exacta depende del sector, la competencia y el punto de partida."),
+   "En Casas Digital el SEO mensual para un negocio local se mueve entre 150 y 400 € al mes con un contrato mínimo de 3 meses, y la auditoría inicial es gratuita. El diseño web en Cádiz empieza en 300 €. La inversión exacta depende del sector, la competencia y el punto de partida."),
  ],
 }

@@ -12,7 +12,7 @@ POST = {
  "h1": "SEO en Chiclana de la Frontera: qué buscan los chiclaneros y cómo aparecer en Google",
  "intro": "Chiclana tiene una particularidad que ninguna otra ciudad de la bahía tiene: su mercado se duplica en verano. Un negocio de Chiclana tiene que posicionar para 85.000 chiclaneros todo el año y para La Barrosa y Sancti Petri de junio a septiembre. Aquí explico qué busca la gente, qué competencia hay por sector y cómo se posiciona una web en Chiclana.",
  "empuja": ("../seo-chiclana.html", "agencia SEO en Chiclana"),
- "cta_p": "Trabajo el SEO de negocios de Chiclana y de toda la bahía con Search Console abierto: ves lo que pasa cada mes y por qué, sin permanencia.",
+ "cta_p": "Trabajo el SEO de negocios de Chiclana y de toda la bahía con Search Console abierto: ves lo que pasa cada mes y por qué con un contrato mínimo de 3 meses.",
  "cta_h2": "¿Tienes un negocio en Chiclana y no apareces en Google?",
  "cta_btn": "Ver SEO en Chiclana →",
  "toc": [
@@ -75,11 +75,11 @@ POST = {
   ]),
   ("h2", "plazos", "Cuánto tarda y cuánto cuesta en Chiclana"),
   ("p", "Como referencia para Chiclana: los <strong>primeros movimientos en 4-6 semanas</strong> (ficha y base técnica), <strong>mejoras claras en 3-4 meses</strong> en sectores de competencia media o baja, y <strong>6-12 meses</strong> para competir donde ya hay agencias trabajando (clínicas dentales, inmobiliarias). Para los negocios de playa, el calendario manda: hay que estar listo en abril, no en junio."),
-  ("p", "En <a href=\"../seo-chiclana.html\">Casas Digital trabajo el SEO en Chiclana</a> con una auditoría inicial gratuita, SEO mensual para un negocio local de Chiclana que suele moverse <strong>entre 150 y 400 € al mes</strong>, sin permanencia, y diseño web desde 300 €. Cada caso es distinto: un restaurante de La Barrosa no necesita lo mismo que una gestoría del centro, y el presupuesto se ajusta a lo que realmente hace falta, no a un paquete cerrado."),
+  ("p", "En <a href=\"../seo-chiclana.html\">Casas Digital trabajo el SEO en Chiclana</a> con una auditoría inicial gratuita, SEO mensual para un negocio local de Chiclana que suele moverse <strong>entre 150 y 400 € al mes</strong> con un contrato mínimo de 3 meses, y diseño web desde 300 €. Cada caso es distinto: un restaurante de La Barrosa no necesita lo mismo que una gestoría del centro, y el presupuesto se ajusta a lo que realmente hace falta, no a un paquete cerrado."),
  ],
  "faqs": [
   ("¿Cuánto cuesta el SEO en Chiclana de la Frontera?",
-   "La auditoría inicial es gratuita. El SEO mensual para un negocio local de Chiclana suele moverse entre 150 y 400 € al mes, sin permanencia, y el diseño web empieza en 300 €. El presupuesto exacto depende del sector, la competencia y el punto de partida; se decide después de la auditoría, no antes."),
+   "La auditoría inicial es gratuita. El SEO mensual para un negocio local de Chiclana suele moverse entre 150 y 400 € al mes con un contrato mínimo de 3 meses, y el diseño web empieza en 300 €. El presupuesto exacto depende del sector, la competencia y el punto de partida; se decide después de la auditoría, no antes."),
   ("¿Es lo mismo hacer SEO en Chiclana que en Cádiz capital?",
    "No. Chiclana busca en su propio nombre y tiene una costa que funciona como un mercado aparte en verano. Una web optimizada para Cádiz capital no aparece para <em>dentista Chiclana</em> ni para <em>restaurante La Barrosa</em> salvo que tenga páginas y señales específicas para Chiclana."),
   ("¿Cuándo tengo que empezar a trabajar el SEO si mi negocio vive del verano?",

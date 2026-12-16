@@ -33,7 +33,7 @@ DW_COMPARE = [
     ("SEO", "Nada.", "Depende; suele ser un extra.", "Incluido en el precio: base completa desde el día uno."),
     ("Contenido", "Genérico.", "Te piden los textos tú y los colocan.", "Escribo los textos orientados a búsquedas de {short}."),
     ("Propiedad", "Tuya, pero muchas veces en una plataforma cerrada.", "A veces el dominio va a nombre de la agencia.", "Todo a tu nombre: dominio, hosting y Search Console."),
-    ("Después de entregar", "Nada.", "Mantenimiento opcional.", "SEO mensual opcional, sin permanencia."),
+    ("Después de entregar", "Nada.", "Mantenimiento opcional.", "SEO mensual opcional, con mínimo de 3 meses."),
     ("Tiempo", "Semanas de trámites.", "2-4 meses.", "2-3 semanas."),
 ]
 

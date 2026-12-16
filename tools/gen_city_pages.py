@@ -160,14 +160,14 @@ def seo_body(slug):
     <div>
       <table class="price-table">
         <thead><tr><th scope="col">Servicio</th><th scope="col">Desde</th><th scope="col">Qué incluye</th></tr></thead><tbody>
-        <tr><th scope="row">Auditoría SEO</th><td>Gratis</td><td>Análisis de tu web y tu GBP, lista de fallos priorizados y plan a 90 días</td></tr>
+        <tr><th scope="row">Diagnóstico SEO exprés</th><td>Gratis</td><td>Revisión rápida de tu web y tu ficha de Google: qué falla y qué corregir primero</td></tr><tr><th scope="row">Auditoría SEO completa</th><td>150 €</td><td>Análisis de tu web y tu GBP, lista de fallos priorizados y plan a 90 días</td></tr>
         <tr><th scope="row">SEO local mensual</th><td>150 €/mes</td><td>GBP, contenido local, enlaces internos, seguimiento mensual de posiciones</td></tr>
         <tr><th scope="row">Diseño web + SEO</th><td>300 €</td><td>Web rápida, optimizada para búsquedas de {c['short']}, sin dominio ni hosting</td></tr>
         <tr><th scope="row">Automatización / Agente IA</th><td>150 € / 450 €</td><td>Formularios que avisan al móvil, informes automáticos, agente de teléfono 24/7</td></tr>
       </tbody></table>
     </div>
     <div>
-      <p style="color:var(--gray);line-height:1.8;margin-bottom:16px">Los precios son «desde» porque dependen del número de URLs, de la competencia del sector en {c['short']} y del punto de partida de la web. La auditoría es gratuita y sin compromiso: te digo lo que hay antes de que decidas si seguimos.</p>
+      <p style="color:var(--gray);line-height:1.8;margin-bottom:16px">Los precios son «desde» porque dependen del número de URLs, de la competencia del sector en {c['short']} y del punto de partida de la web. El diagnóstico inicial es gratuito y sin compromiso: te digo lo que hay antes de que decidas si seguimos.</p>
       <p style="color:var(--gray);line-height:1.8">Si ya tienes web del Kit Digital, en la mayoría de los casos se aprovecha: se arregla lo que falla y se le añade el SEO que nunca tuvo. Rehacer desde cero solo tiene sentido cuando la web no se puede actualizar.</p>
       <a href="contacto.html" class="btn btn--primary" style="margin-top:12px">Pide tu auditoría gratis →</a>
     </div>
@@ -372,7 +372,7 @@ def hub_body(kind):
         ("¿Cubres toda la bahía o solo la capital?",
          "Los seis municipios: Cádiz, Jerez de la Frontera, San Fernando, Chiclana de la Frontera, Puerto Real y El Puerto de Santa María. Cada uno tiene su propia página porque Google trata cada ciudad como una búsqueda distinta."),
         ("¿Cuánto cuesta el SEO local en la bahía?",
-         "La auditoría es gratuita. El SEO mensual va desde 150 €/mes y el diseño web desde 300 €. El precio final depende del sector, de la competencia en tu ciudad y del punto de partida de tu web."),
+         "El diagnóstico inicial es gratuito y la auditoría completa cuesta 150 €. El SEO mensual va de 150 a 400 €/mes, con un mínimo de 3 meses, y el diseño web desde 300 €. El precio final depende del sector, de la competencia en tu ciudad y del punto de partida de tu web."),
     ] if is_seo else [
         ("¿Cuánto cuesta una web en la bahía de Cádiz?",
          "Desde 300 € una landing, desde 600 € una web de 5-6 páginas. Sin dominio ni hosting. Presupuesto cerrado antes de empezar."),
