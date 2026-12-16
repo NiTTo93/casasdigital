@@ -479,3 +479,15 @@ a.btn--outline, .article-body a.btn--outline, .blog-cta a.btn--outline {
 /* FAQ en home (h3 + p dentro de .faq__item) */
 .faq__item h3{font-size:1.05rem;font-weight:700;color:var(--white);margin:0 0 8px}
 .faq__item p{margin:0;color:var(--gray);font-size:.95rem;line-height:1.7}
+
+/* Tablas apiladas en movil (landings de sector, 2026-12-16): cada fila = tarjeta */
+@media (max-width:768px){
+  .price-table.t-stack thead{display:none}
+  .price-table.t-stack tbody{display:block}
+  .price-table.t-stack tr{display:block;padding:16px;border-bottom:1px solid var(--dark-3)}
+  .price-table.t-stack tr:last-child{border-bottom:none}
+  .price-table.t-stack th[scope="row"]{display:block;background:none;border-bottom:none;text-transform:none;letter-spacing:0;font-size:1rem;padding:0 0 10px;color:var(--white)}
+  .price-table.t-stack td{display:block;border-bottom:none;padding:0 0 12px}
+  .price-table.t-stack td:last-child{padding-bottom:0}
+  .price-table.t-stack td::before{content:attr(data-l);display:block;color:var(--accent);font-size:.72rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;margin-bottom:2px}
+}
