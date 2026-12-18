@@ -46,7 +46,7 @@ CITIES = {
                  "Clínicas dentales, veterinarios y estética", "Despachos de abogados y gestorías", "Comercio del centro y hostelería"],
         angles=[
             ("El mercado más competido de la bahía, y el más descuidado",
-             "En Jerez hay más agencias y más inversión en publicidad que en el resto de la bahía junta. Pero casi ninguna de esas agencias posiciona su propia web por sus keywords de servicio en Jerez: se venden pornetwork y por Kit Digital, venden anuncios y redes, no posicionamiento orgánico. Ese hueco entre lo que se vende y lo que se entrega es exactamente donde trabaja una agencia SEO que enseña sus resultados antes de pedir nada."),
+             "En Jerez hay más agencias y más inversión en publicidad que en el resto de la bahía junta. Pero casi ninguna de esas agencias posiciona su propia web por sus keywords de servicio en Jerez: se venden por el Kit Digital, venden anuncios y redes, no posicionamiento orgánico. Ese hueco entre lo que se vende y lo que se entrega es exactamente donde trabaja una agencia SEO que enseña sus resultados antes de pedir nada."),
             ("Bodegas y enoturismo: un sector con búsqueda internacional",
              "Jerez tiene un activo que ninguna otra ciudad de la bahía tiene: un sector con demanda global. Una bodega con web en castellano e inglés, schema de eventos para visitas y espectáculos, fotos propias y reseñas de visitantes es capaz de salir en «jerez wine tour» o «visita bodega Jerez», búsquedas que ningún competidor local está trabajando bien."),
             ("Webs del Kit Digital en Jerez",
@@ -87,7 +87,7 @@ CITIES = {
         name="Puerto Real", short="Puerto Real", pop="~42.000 habitantes",
         fleet_keys=["controldeplagaspuertoreal.es", "reformaspuertoreal.es"],
         neighbors=["cadiz", "san-fernando", "jerez"],
-        sectors=["Universidad (UCA, Campus de Puerto Real) y formación", "Industria e ingeniería (Airbus, navantas, Astilleros)",
+        sectors=["Universidad (UCA, Campus de Puerto Real) y formación", "Industria e ingeniería (Airbus, Navantia, astilleros)",
                  "Comercio y hostelería del casco", "Clínicas y servicios de salud", "Servicios del hogar", "Deporte y actividades infantiles"],
         angles=[
             ("Una ciudad con industria y universidad, no solo comercio",
@@ -129,7 +129,7 @@ def kw_dw(slug):
     c = CITIES[slug]
     short = c['short'] if slug != 'puerto-santa-maria' else 'El Puerto de Santa María'
     return dict(
-        title=f"Diseño web en {short} — Webs que posicionan en Google, desde 300€ | Casas Digital",
+        title=f"Diseño web en {short} — Webs que posicionan en Google, desde 300€ ({YEAR}) | Casas Digital",
         desc=f"Diseño web en {c['name']}: páginas web rápidas, optimizadas para SEO local en {c['short']} y la bahía de Cádiz. Desde 300€ (sin dominio ni hosting). Pide presupuesto sin compromiso.",
         h1=f"Diseño web en {short}",
         tag=f"Diseño web · {c['name']}",

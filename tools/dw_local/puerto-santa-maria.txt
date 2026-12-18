@@ -1,0 +1,6 @@
+intro: El Puerto reúne tres mercados en un mismo municipio, y cada uno busca de una forma distinta. La web tiene que reflejarlo:
+- Casco histórico | Comercio, hostelería, clínicas y despachos en un radio de pocas calles. Gana quien tiene la ficha de Google bien trabajada y una web que diga lo mismo, con una página por servicio y el nombre del municipio en cada una.
+- Paseo marítimo y La Puntilla | La búsqueda cambia con el calendario: chiringuitos y restaurantes aparecen por consultas de temporada. Conviene tener esas páginas publicadas meses antes del verano, porque Google tarda en posicionarlas.
+- Valdelagrana | Urbanización de playa con público de fuera que no conoce el municipio. Aquí las búsquedas llevan el nombre de la urbanización, y una web que solo dice «El Puerto» pierde todas esas consultas.
+- Bodegas y enoturismo | Quien visita una bodega busca visitas, horarios y reservas, muchas veces en inglés. La web tiene que permitir reservar sin llamar y explicar la visita con fotos propias: es un público que decide desde el móvil y desde fuera de la provincia.
+- Puerto y zona de pesca | Empresas y comercios que trabajan con el puerto buscan proveedores, no clientes de paso. Para ellos la web es una tarjeta de presentación: servicios, trayectoria y un contacto directo.

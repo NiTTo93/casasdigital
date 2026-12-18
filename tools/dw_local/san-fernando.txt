@@ -1,0 +1,5 @@
+intro: San Fernando se busca por su nombre, no como una parte de Cádiz. Estas son las zonas que marcan qué páginas necesita una web del municipio:
+- Calle Real y casco | Comercio y hostelería de proximidad. La gente busca desde el móvil y en el mapa: la ficha de Google y la web tienen que coincidir al detalle, con el nombre de la Isla en cada página.
+- Bahía Sur y alrededores | Zona comercial a la que acude gente de todo el municipio. Los negocios de la zona aparecen por búsquedas de marca y de horario, y una web que confirma lo que Maps promete cierra más llamadas.
+- Polígono IPEC | Empresas y talleres que buscan clientes de toda la bahía, no solo de la Isla. Su web necesita una página por servicio, las zonas que cubre y un teléfono visible; el formulario largo sobra.
+- Barrios residenciales | Servicios del hogar, autoescuelas, fisioterapia y actividades. Se buscan por cercanía («cerca de mí»), así que la web tiene que nombrar los barrios a los que el negocio se desplaza.

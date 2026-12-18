@@ -1,0 +1,5 @@
+intro: Chiclana funciona como dos ciudades: el municipio de todo el año y la costa de temporada. Una web que no separa las dos pierde la mitad de sus búsquedas:
+- Centro de Chiclana | Comercio, gestorías, clínicas y despachos. Es la búsqueda de proximidad de todo el año, y la decide la ficha de Google junto con una web que diga en qué calle estás y a qué zona sirves.
+- La Barrosa | Hostelería, turismo y servicios para quienes viven allí todo el año. Conviene tener las páginas de temporada publicadas mucho antes de que empiece el verano, con fotos y carta legibles en el móvil.
+- Novo Sancti Petri | Urbanizaciones, campos de golf y segunda residencia. Se busca en español y en inglés, y el cliente decide desde fuera: la web tiene que responder precios, disponibilidad y cómo llegar sin depender de una llamada.
+- Zonas de reforma y obra nueva | Es el mercado de reformas e inmobiliarias más activo de la bahía. Aquí la web compite con portales nacionales: gana quien tiene páginas por tipo de trabajo y por zona, con casos reales y fotos propias.

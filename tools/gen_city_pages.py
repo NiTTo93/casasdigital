@@ -15,6 +15,7 @@ from content_dw_audit import DW_AUDIT
 from content_dw_common import *
 from content_seo_plan import SEO_KW_INTRO, SEO_KW, SEO_PLAN_INTRO, SEO_PLAN
 from content_dw_extra import *
+from content_dw_local import dw_local, DW_ZONES_TAG, DW_ZONES_TITLE, DW_FLEET_TAG, DW_FLEET_TITLE, DW_FLEET_INTRO, DW_BRIDGE, DW_HUB_COMPARE_INTRO
 from city_data import CITIES, FLEET, SITE, WA, TODAY, YEAR, kw_seo, kw_dw
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -197,6 +198,7 @@ def seo_body(slug):
   <h2 class="section__title">Dudas habituales antes de contratar SEO en {c['short']}</h2>
   {faq_block(faqs)}
   <div style="margin-top:36px">{neighbors_block(slug, 'seo')}</div>
+  <p style="text-align:center;margin:24px auto 0;max-width:640px">{DW_BRIDGE.format(link='<a href="diseno-web-' + slug + '.html">diseño web en ' + c['name'] + '</a>')}</p>
 </div>
 </section>
 
@@ -226,8 +228,19 @@ def dw_body(slug):
          "No. Publicar una web es el 20 %; el otro 80 % es SEO: contenido por servicio y por ciudad, Google Business Profile, citas locales y enlaces. Por eso todas las webs que hago ya salen con la base SEO montada, y el mantenimiento mensual es opcional pero recomendable."),
         (f"¿Trabajas con negocios de {c['short']} que ya tienen web?",
          f"Sí. Lo más habitual es que lleguen con una web del Kit Digital o de una agencia anterior que no posiciona. La reviso, te digo qué aprovecho y qué rehago, y te paso presupuesto por separado."),
-    ] + [(q.format(short=c['short'], name=c['name']), a.format(short=c['short'], name=c['name'])) for q, a in DW_FAQ_LONG + DW_FAQ_EXTRA]
+    ] + [(q.format(short=c['short'], name=c['name']), a.format(short=c['short'], name=c['name'])) for q, a in DW_FAQ_LONG + DW_FAQ_EXTRA] + [
+        (f"¿Haces diseño web solo en {c['short']}?",
+         f"No. Trabajo con negocios de toda la bahía y de la provincia de Cádiz, y tengo una página propia para {', '.join([c['short']] + [CITIES[n]['short'] for n in c['neighbors']])}, porque lo que cambia en cada municipio es cómo busca la gente. Si tu negocio trabaja en varios pueblos, la web se estructura con una página por zona.")
+    ]
     da = DW_AUDIT[slug]
+    fleet_section = ""
+    if c.get("fleet_keys"):
+        fleet_section = section_light(DW_FLEET_TAG, DW_FLEET_TITLE, p(DW_FLEET_INTRO, last=True) + fleet_block(c["fleet_keys"]))
+    loc = dw_local(slug)
+    local_section = ""
+    if loc:
+        local_section = section_dark(DW_ZONES_TAG.format(name=c["name"]), DW_ZONES_TITLE.format(name=c["name"]),
+                                     p(loc["intro"]) + list_block(loc["zones"]))
     dw_new = (
         section_light("Lo que incluye", "Qué lleva una web hecha para posicionar en " + c['short'], p(DW_WHAT_INTRO, last=True) + check_list([w.format(short=c['short']) for w in (f"{a}: {b}" for a, b in DW_WHAT)]))
         + section_dark("Técnica", DW_TECH_TITLE, p(DW_TECH_INTRO.format(short=c['short'])) + list_block([(a, b.format(short=c['short'])) for a, b in DW_TECH]))
@@ -289,6 +302,10 @@ def dw_body(slug):
   {conclusion_block(da['conclusion'])}
 </div>
 </section>
+
+{fleet_section}
+
+{local_section}
 
 {dw_new}
 
@@ -366,6 +383,12 @@ def hub_body(kind):
         f'<p>{CITIES[s]["pop"]}. {"SEO local, GBP y contenido por ciudad." if is_seo else "Webs rápidas con base SEO local, desde 300 €."}</p>'
         f'<div class="service__price">{CITIES[s]["name"]}</div></div>' for s in ORDER)
     algeciras_note = '  <p style="color:var(--gray);font-size:.95rem;margin:16px 0 0">Fuera de la bahía también trabajo el <a href="seo-algeciras.html">SEO local en Algeciras y el Campo de Gibraltar</a>.</p>'
+    compare_section = ""
+    if not is_seo:
+        compare_rows = [[CITIES[s]["name"], CITIES[s]["pop"], "; ".join(CITIES[s]["sectors"][:3])] for s in ORDER]
+        compare_section = section_light("Comparativa", "Qué cambia de un municipio a otro",
+                                        p(DW_HUB_COMPARE_INTRO, last=True) + '<div style="overflow-x:auto">'
+                                        + table(["Municipio", "Tamaño", "Sectores con más búsquedas"], compare_rows) + '</div>')
     faqs = [
         ("¿Cuál es la diferencia entre hacer SEO en Cádiz, Jerez o Chiclana?",
          "La intención y la competencia. En Cádiz capital y Jerez hay más volumen y más agencias; en San Fernando, Puerto Real, Chiclana y El Puerto hay menos volumen pero muchas menos webs trabajadas, y por eso se llega antes al top 3. La estrategia cambia por ciudad, el método es el mismo."),
@@ -418,6 +441,8 @@ def hub_body(kind):
   </div>
 </div>
 </section>
+
+{compare_section}
 
 <section class="section section--dark">
 <div class="container">
